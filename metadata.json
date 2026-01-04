@@ -1,0 +1,8 @@
+{
+  "name": "Projer - AI Project Architect",
+  "description": "A high-performance project management and architecture tool powered by Gemini. Transform vague ideas into structured project roadmaps with AI-driven task breakdowns and resource visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
